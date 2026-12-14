@@ -3,7 +3,7 @@
 
 package:
   name: r-dlstats
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 589b10f98dd83ec56a35c7988622157a5cd2935006b264504a338f1eabfffc27
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
